@@ -1,2 +1,2 @@
 # Coach
-Claud Code Test für Coach
+Claude Code Test für Coach
